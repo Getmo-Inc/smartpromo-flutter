@@ -1,6 +1,6 @@
 # SmartPromo Flutter
 
-O SmartPromo é uma SDK para envio de notas em campanhas promocionais, compatível com Android API 21+ e iOS 14+
+O SmartPromo é uma SDK para envio de notas em campanhas promocionais, compatível com Android API 21+ e iOS 15+
 
 ## Instalação
 
@@ -148,7 +148,7 @@ import java.lang.Exception
 
 ### iOS
 
-Primeiramente confirme que seu projeto iOS esteja configurado para `IPHONEOS_DEPLOYMENT_TARGET = 14.0;` ou superior.
+Primeiramente confirme que seu projeto iOS esteja configurado para `IPHONEOS_DEPLOYMENT_TARGET = 15.0;` ou superior.
 
 #### Swift Package Manager
 
